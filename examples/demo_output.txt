@@ -1,0 +1,30 @@
+$ python src/cli.py keygen alice
+created identity 'alice'
+fingerprint: 917a8739d4063f8dd86cfb137c7ddb3a07bbe3d37115dcb58b6d62cde4b78371
+(exit code 0)
+
+$ python src/cli.py keygen bob
+created identity 'bob'
+fingerprint: 117ff11881b04535f9b8ba3e665d35d8cb903066c15a58bad73c772c6b56cc28
+(exit code 0)
+
+$ python src/cli.py keygen eve
+created identity 'eve'
+fingerprint: 1065fecf429e95e05234df2bfdfaf9aadb765904ecfe82fa3a629fd7dd023a78
+(exit code 0)
+
+$ python src/cli.py share sample_input.txt --from alice --to bob -o exam.sfs
+wrote exam.sfs (1320 bytes) for bob
+(exit code 0)
+
+$ python src/cli.py receive exam.sfs --as eve --from alice
+error: you are not an authorized recipient of this package
+(exit code 1)
+
+$ python src/cli.py receive exam.sfs --as bob --from alice
+verified signature from alice; saved downloads/sample_input.txt
+(exit code 0)
+
+$ python src/cli.py receive exam.sfs --as bob --from alice
+error: replay detected: this package was already received
+(exit code 1)

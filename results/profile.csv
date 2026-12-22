@@ -1,0 +1,7 @@
+size_MiB,step,median_ms
+10,aes_gcm,1.61
+10,aes_gcm_plus_buffer_joins,14.41
+10,rsa_pss_sign_with_sha256,9.72
+100,aes_gcm,65.88
+100,aes_gcm_plus_buffer_joins,180.54
+100,rsa_pss_sign_with_sha256,95.28

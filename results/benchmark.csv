@@ -1,0 +1,31 @@
+group,case,operation,median_ms,iqr_ms,MiB_per_s_or_overhead_bytes
+keys,identity,create,626.524,153.983,
+keys,identity,unlock,609.032,74.749,
+size,1 KiB,gcm_only,0.003,0.000,356.7
+size,1 KiB,sha256_only,0.001,0.000,736.2
+size,1 KiB,seal,1.543,0.068,0.6
+size,1 KiB,open,1.492,0.099,0.7
+size,64 KiB,gcm_only,0.012,0.001,5145.9
+size,64 KiB,sha256_only,0.046,0.001,1353.4
+size,64 KiB,seal,1.733,0.101,36.1
+size,64 KiB,open,1.566,0.431,39.9
+size,1 MiB,gcm_only,0.146,0.028,6830.7
+size,1 MiB,sha256_only,0.712,0.014,1403.8
+size,1 MiB,seal,3.525,0.365,283.7
+size,1 MiB,open,2.635,0.267,379.4
+size,10 MiB,gcm_only,1.515,0.170,6600.0
+size,10 MiB,sha256_only,7.150,0.089,1398.6
+size,10 MiB,seal,28.823,1.418,346.9
+size,10 MiB,open,32.133,10.152,311.2
+size,100 MiB,gcm_only,74.769,25.688,1337.5
+size,100 MiB,sha256_only,90.401,7.671,1106.2
+size,100 MiB,seal,302.259,61.608,330.8
+size,100 MiB,open,293.863,34.231,340.3
+recipients,1,seal,2.339,0.068,1226
+recipients,1,open,2.325,0.081,1226
+recipients,5,seal,2.624,0.111,3562
+recipients,5,open,2.326,0.071,3562
+recipients,10,seal,3.051,0.474,6482
+recipients,10,open,3.068,0.089,6482
+recipients,50,seal,7.249,0.214,29842
+recipients,50,open,3.164,0.105,29842
