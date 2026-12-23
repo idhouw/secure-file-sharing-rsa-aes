@@ -2,8 +2,8 @@
 
 A command-line tool that encrypts a file for chosen recipients, signs it as the sender, and rejects packages that were altered, forged or replayed. Final project, Cryptography and Information Security (MKL1304132), University of Mataram.
 
-- **Student:** [YOUR FULL NAME]
-- **Student ID:** [YOUR NIM]
+- **Student:** Muhammad Ridho Kurniawan
+- **Student ID:** F1D02410079
 - **Version:** v1.0
 
 ## Objectives
