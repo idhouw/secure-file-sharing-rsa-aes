@@ -1,0 +1,8 @@
+sfs_data/
+downloads/
+*.key
+*.seen
+*.sfs
+.env
+__pycache__/
+.venv/
