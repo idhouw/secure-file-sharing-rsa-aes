@@ -33,8 +33,8 @@ Architecture, receive flow and package format: [docs/architecture.md](docs/archi
 Python 3.10 or newer (tested on 3.12, Linux).
 
 ```bash
-git clone [GITHUB URL]
-cd secure-file-sharing
+git clone https://github.com/idhouw/secure-file-sharing-rsa-aes.git
+cd secure-file-sharing-rsa-aes
 python -m venv .venv
 source .venv/bin/activate          # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
